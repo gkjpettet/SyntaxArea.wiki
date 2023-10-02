@@ -1,0 +1,1 @@
+A syntax definition is an XML file that describes to `SyntaxArea` how to highlight a syntax (language).
