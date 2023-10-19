@@ -109,7 +109,7 @@ Each `highlightContext` needs a unique name. It's highly recommend that you pref
 
 You can also provide a _fallback_ name for a highlight context. Take the example above. If the theme currently in use by the editor doesn't define a style for a token named `objoComment` then it would check to see if it has a style named `comment` instead. If it did it would fallback to using that styling data. If you don't provide a fallback or if neither the original name or the fallback style are available then the default theme style is used for the token.
 
-You must provide a regex pattern for each `highlightContext` that represents the whole token. This can either match on a single line as (using the `<entryReg>` node) or can span multiple lines using the `<startRegEx>` and `<endRegEx>` nodes as in the example above.
+You must provide a regex pattern for each `highlightContext` that represents the whole token. This can either match on a single line (using the `<entryReg>` node) or can span multiple lines using the `<startRegEx>` and `<endRegEx>` nodes as in the example above.
 
 In the above example the highlighting engine will try to match the `#` character. If it does it will match everything after it up until the pattern in `<endRegEx>` which in this case is a newline.
 
