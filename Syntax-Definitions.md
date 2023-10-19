@@ -137,9 +137,9 @@ A powerful feature of `SyntaxArea` is its ability to extend one definition with 
 </highlightContext>
 ```
 
-Notice the `extension="xojo"` attribute. What this does is when the definition is **first loaded from XML** the editor that the definition belongs to will ask the host application (via the `SyntaxArea.Editor.RequestDefinitionExtension(name)` event) for the `SyntaxArea.HighlightDefinition` corresponding to `name`. In this case, the host will be asked for a definition for `"xojo"`. If the host app doesn't have a definition for that language it returns `Nil`. Since this is only done once when the definition is first loaded there is no performance impact whilst typing from the use of extensions. The editor will then inject all highlight contexts defined in the "xojo" definition into the "xojoCodeFence" context.
+Notice the `extension="xojo"` attribute. What this does is when the definition is **first loaded from XML** the editor that the definition belongs to will ask the host application (via the `SyntaxArea.Editor.RequestDefinitionExtension(name)` event) for the `SyntaxArea.HighlightDefinition` corresponding to `name`. In this case, the host will be asked for a definition for `"xojo"`. If the host app doesn't have a definition for that language it returns `Nil`. Since this is only done once when the definition is first loaded there is no performance impact whilst typing from the use of extensions. The editor will then inject all highlight contexts defined in the `"xojo"` definition into the `"xojoCodeFence"` context.
 
-In this specific example what will happen is that the engine first matches all text that is flanked by ```` ```xojo ```` and ```` ``` ````. It will then pass the matched text to the contexts defined in the "xojo" definition. This allows us to highlight Xojo code within a Markdown code fence. Pretty cool right?
+In this specific example what will happen is that the engine first matches all text that is flanked by ```` ```xojo ```` and ```` ``` ````. It will then pass the matched text to the contexts defined in the `"xojo"` definition. This allows us to highlight Xojo code within a Markdown code fence. Pretty cool right?
 
 It should be clear now why I recommend giving every highlight context name a language-specific prefix as it makes styling easier.
 
