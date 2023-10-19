@@ -119,9 +119,9 @@ It's perfectly reasonable to nest highlight contexts. Take a look at the snippet
 ```xml
 <highlightContext name="htmlTag" fallback="tag">
   <entryRegEx>(&lt;[^&gt;]*&gt;)</entryRegEx>
-  	<highlightContext name="htmlStringInTag" fallback="string">
-	  <entryRegEx>("[^"&gt;&lt;]*")</entryRegEx>
-	</highlightContext>
+    <highlightContext name="htmlStringInTag" fallback="string">
+      <entryRegEx>("[^"&gt;&lt;]*")</entryRegEx>
+    </highlightContext>
 </highlightContext>
 ```
 
