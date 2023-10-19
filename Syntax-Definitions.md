@@ -1,8 +1,8 @@
-A syntax definition is an XML file that describes to `SyntaxArea` how to highlight a syntax (language).
+A syntax definition is an XML file that describes to SyntaxArea how to highlight a syntax (language).
 
 Examples of definition files can be found in the `definitions` folder and their effects can be seen within the demo application.
 
-Below is a simplified example of ObjoScript's language definition. The full version can be found within `definitions/Objo.xml`. Note that regular expressions must be escaped for use within XML. This means symbols's such as `>` must be represented as `&gt;` see [this excellent StackOverflow answer][xmlEscapes] for a complete list.
+Below is a simplified example of Objo's language definition. The full version can be found within `definitions/Objo.xml`. Note that regular expressions must be escaped for use within XML. This means symbols's such as `>` must be represented as `&gt;` see [this excellent StackOverflow answer][xmlEscapes] for a complete list.
 
 ## Example
 
