@@ -1,4 +1,4 @@
-The `SyntaxArea` editor has many customisable appearance properties that let you adjust its look to suit your needs. In addition to colour properties such as `CaretColor` and `BackColor`, tokens (which are produced by the syntax highlighting engine and defined in [[syntax definition files|Syntax Definitions]]) can also be styled. This can be done manually using the `SyntaxArea.Editor.AddToken()` method or these can be specified in _theme files_.
+The `SyntaxArea` editor has many customisable properties that let you adjust its look to suit your needs. In addition to colour properties such as `CaretColor` and `BackColor`, tokens (which are produced by the syntax highlighting engine and defined in [[syntax definition files|Syntax Definitions]]) can also be styled. This can be done manually using the `SyntaxArea.Editor.AddToken()` method or these can be specified in _theme files_.
 
 Theme files are specially formatted JSON files that define the colours to use for the editor as well as defining styles for tokens.
 
