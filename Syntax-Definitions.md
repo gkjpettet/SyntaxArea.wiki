@@ -3,11 +3,11 @@ A syntax definition is an XML file that describes to `SyntaxArea` how to highlig
 Examples of definition files can be found in the `definitions` folder and their effects can be seen within the demo application.
 
 ## Structure
-Below is a simplified example of ObjoScript's language definition. The full version can be found within `definitions/ObjoScript.xml`. Note that regular expressions must be escaped for use within XML. This means symbols's such as `>` must be represented as `&gt;` for example.
+Below is a simplified example of ObjoScript's language definition. The full version can be found within `definitions/Objo.xml`. Note that regular expressions must be escaped for use within XML. This means symbols's such as `>` must be represented as `&gt;` for example.
 
 ```xml
 <highlightDefinition>
-  <name>ObjoScript</name> <!-- The name of the language. Mandatory -->
+  <name>Objo</name> <!-- The name of the language. Mandatory -->
   
   <!-- This pattern stipulates the start and end of a block. Multiple block start and end tags can be used -->
   <blockStartMarker indent="1">\{\s*(?:$|#)</blockStartMarker> <!-- `indent` stipulates how much to indent. If in doubt, use 1 -->
