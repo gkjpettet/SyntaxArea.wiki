@@ -3,7 +3,9 @@ A syntax definition is an XML file that describes to `SyntaxArea` how to highlig
 Examples of definition files can be found in the `definitions` folder and their effects can be seen within the demo application.
 
 ## Structure
-Below is a simplified example of ObjoScript's language definition. The full version can be found within `definitions/Objo.xml`. Note that regular expressions must be escaped for use within XML. This means symbols's such as `>` must be represented as `&gt;` for example.
+Below is a simplified example of ObjoScript's language definition. The full version can be found within `definitions/Objo.xml`. Note that regular expressions must be escaped for use within XML. This means symbols's such as `>` must be represented as `&gt;` see [this excellent StackOverflow answer][xmlEscapes] for a complete list.
+
+### Example
 
 ```xml
 <highlightDefinition>
@@ -22,8 +24,8 @@ Below is a simplified example of ObjoScript's language definition. The full vers
     </symbol>
   </symbols>
 
-  <!-- Each definition file should have at needs a `contexts` element. Nested within `contexts` are `highlight contexts` which 
-  define the patterns to match against. You can stipulate the case sensitivity at the `contexts` level. -->
+  <!-- Each definition file should have at least one `contexts` element. Nested within `<contexts>` are `<highlightContext>` nodes which 
+  define the regular expressions to match tokens in the editor's text that can be styled. You can stipulate the case sensitivity at the `<contexts>` or `<highlightContext>` level. -->
   <contexts caseSensitive="yes"> <!-- ObjoScript is case-sensitive -->
     <!-- Each highlight context should have a unique name. The editor will look for a style in the current theme matching this
     this name in order to style the token. Themes are encouraged to define a handful of common style names. Thanks to this you can
@@ -50,3 +52,5 @@ Below is a simplified example of ObjoScript's language definition. The full vers
   </contexts>
 </highlightDefinition>
 ```
+
+[xmlEscapes]: https://stackoverflow.com/a/1091953/278816 
