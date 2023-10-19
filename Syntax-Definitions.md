@@ -1,4 +1,4 @@
-A syntax definition is an XML file that describes to SyntaxArea how to highlight a syntax (language).
+A syntax definition is an XML file that describes to `SyntaxArea` how to highlight a syntax (language).
 
 Examples of definition files can be found in the `definitions` folder and their effects can be seen within the demo application.
 
@@ -57,7 +57,7 @@ Let's take a closer look at each section more closely.
 The `<name>` node stipulates the definition's name.
 
 ## Block markers
-SyntaxEditor supports automatically indenting code within blocks and can optionally allow the folding of blocks of code. To do this the editor needs to know what constitutes the start and end of a block. For example, in a curly brace language, `{` is the start of a block and `}` is the end of a block. We indicate this to the editor in a definition file using the `<blockStartMarker>` and `<blockEndMarker>` nodes.
+`SyntaxEditor` supports automatically indenting code within blocks and can optionally allow the folding of blocks of code. To do this the editor needs to know what constitutes the start and end of a block. For example, in a curly brace language, `{` is the start of a block and `}` is the end of a block. We indicate this to the editor in a definition file using the `<blockStartMarker>` and `<blockEndMarker>` nodes.
 
 `<blockStartMarker>` and `<blockEndMarker>` nodes should be provided **as a pair**. A definition may provide no block markers (for example plain text or Markdown doesn't really have a context of blocks) or any number so long as they are paired. This is useful for languages such as Xojo which have blocks demarcated with lots of different keywords (`do...loop`, `if...end if`, etc).
 
@@ -128,7 +128,7 @@ It's perfectly reasonable to nest highlight contexts. Take a look at the snippet
 Firstly notes again how the `<` and `>` have to be escaped in XML (as &lt; and &gt; respectively). In this example the highlighter will first find an html tag (e.g. `<div name="main">`) and mark it as an `htmlTag` (falling back to `tag` if the theme doesn't have a style named `htmlTag`). Then the highlighter will take the string matched by the regex in `<entryRegEx>` and forward it for processing to any sub contexts (i.e. nested highlight contexts). In this case it will look for characters encased within double quotes. If it finds any it marks them as `htmlStringInTag` tokens for further styling.
 
 ## Definition extensions
-A powerful feature of SyntaxArea is its ability to extend one definition with the contents of another definition. Let's take a look at what this looks like, this time with a snippet from the `Markdown.xml` definition for code fences:
+A powerful feature of `SyntaxArea` is its ability to extend one definition with the contents of another definition. Let's take a look at what this looks like, this time with a snippet from the `Markdown.xml` definition for code fences:
 
 ```xml
 <highlightContext name="xojoCodeFence" fallback="codeFence" extension="xojo">
