@@ -24,8 +24,8 @@ Below is a simplified example of ObjoScript's language definition. The full vers
     </symbol>
   </symbols>
 
-  <!-- Each definition file should have at least one `contexts` element. Nested within `<contexts>` are `<highlightContext>` nodes which 
-  define the regular expressions to match tokens in the editor's text that can be styled. You can stipulate the case sensitivity at the `<contexts>` or `<highlightContext>` level. -->
+  <!-- Each definition file should have at least one `contexts` element. Nested within `contexts` are `highlightContext` nodes which 
+  define the regular expressions to match tokens in the editor's text that can be styled. You can stipulate the case sensitivity at the `contexts` or `highlightContext` level. -->
   <contexts caseSensitive="yes"> <!-- ObjoScript is case-sensitive -->
     <!-- Each highlight context should have a unique name. The editor will look for a style in the current theme matching this
     this name in order to style the token. Themes are encouraged to define a handful of common style names. Thanks to this you can
