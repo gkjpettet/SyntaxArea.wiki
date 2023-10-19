@@ -125,7 +125,7 @@ It's perfectly reasonable to nest highlight contexts. Take a look at the snippet
 </highlightContext>
 ```
 
-Firstly notes again how the `<` and `>` have to be escaped in XML (as &lt; and &gt; respectively). In this example the highlighter will first find an html tag (e.g. `<div name="main">`) and mark it as an `htmlTag` (falling back to `tag` if the theme doesn't have a style named `htmlTag`). Then the highlighter will take the string matched by the regex in `<entryRegEx>` and forward it for processing to any sub contexts (i.e. nested highlight contexts). In this case it will look for characters encased within double quotes. If it finds any it marks them as `htmlStringInTag` tokens for further styling.
+Firstly notes again how the `<` and `>` have to be escaped in XML (as `&lt;` and `&gt;` respectively). In this example the highlighter will first find an html tag (e.g. `<div name="main">`) and mark it as an `htmlTag` (falling back to `tag` if the theme doesn't have a style named `htmlTag`). Then the highlighter will take the string matched by the regex in `<entryRegEx>` and forward it for processing to any sub contexts (i.e. nested highlight contexts). In this case it will look for characters encased within double quotes. If it finds any it marks them as `htmlStringInTag` tokens for further styling.
 
 ## Definition extensions
 A powerful feature of `SyntaxArea` is its ability to extend one definition with the contents of another definition. Let's take a look at what this looks like, this time with a snippet from the `Markdown.xml` definition for code fences:
