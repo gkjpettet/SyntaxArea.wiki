@@ -69,7 +69,7 @@ All themes should consider the below keys as **mandatory**.
 
 `invisibleCharacterColor`: The colour to use for invisible characters (e.g. spaces, tabs).
 
-`styles`: An object containing zero or more `TokenStyle` objects.
+`styles`: An object containing zero or more `TokenStyle` objects. Each key is the name of the token to which the style belongs.
 
 `backColor`: The editor's background colour.
 
