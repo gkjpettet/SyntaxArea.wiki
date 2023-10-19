@@ -132,8 +132,8 @@ A powerful feature of `SyntaxArea` is its ability to extend one definition with 
 
 ```xml
 <highlightContext name="xojoCodeFence" fallback="codeFence" extension="xojo">
-	<startRegEx>^```xojo[ ]*\n</startRegEx>
-	<endRegEx>^```(\n|$)</endRegEx>
+  <startRegEx>^```xojo[ ]*\n</startRegEx>
+    <endRegEx>^```(\n|$)</endRegEx>
 </highlightContext>
 ```
 
