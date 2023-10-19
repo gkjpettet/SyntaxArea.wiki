@@ -84,7 +84,7 @@ Here's the simplified Objo class symbol definition:
 
 ```xml
 <symbol type="class">
-	<entryRegEx>^\s*class [^ {]*</entryRegEx>
+  <entryRegEx>^\s*class [^ {]*</entryRegEx>
 </symbol>
 ```
 
