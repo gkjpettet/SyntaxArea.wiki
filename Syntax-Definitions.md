@@ -7,7 +7,7 @@ Below is a simplified example of Objo's language definition. The full version ca
 ## Example
 
 ```xml
-<highlightDefinition>
+<highlightDefinition version="1.1">
   <name>Objo</name> <!-- The name of the language. Mandatory -->
   
   <!-- This pattern stipulates the start and end of a block. Multiple block start and end tags can be used -->
@@ -52,6 +52,9 @@ Below is a simplified example of Objo's language definition. The full version ca
 ```
 
 Let's take a closer look at each section more closely.
+
+## Version
+The `version` attribute of the `<highlightDefinition>` node stipulates the **minimum** version of the `SyntaxArea` highlighting engine that this definition requires. The editor will not load the definition if the definition's minimum version exceeds the engine's.
 
 ## Name
 The `<name>` node stipulates the definition's name.
