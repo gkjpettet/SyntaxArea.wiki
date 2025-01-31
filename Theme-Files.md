@@ -162,6 +162,19 @@ All themes should consider the below keys as **mandatory**.
 `invisibleCharacterColor`: The colour to use for invisible characters (e.g. spaces, tabs).
 
 `styles`: An object containing zero or more `TokenStyle` objects. Each key is the name of the token to which the style belongs.
+The following styles should be provided by every theme:
+- comment
+- directive
+- escape
+- identifier
+- keyword
+- lowercaseIdentifier
+- number
+- placeholder
+- string
+- type
+- uppercaseIdentifier
+- url
 
 `backColor`: The editor's background colour.
 
